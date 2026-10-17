@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eff6ff" />
+    <meta name="description" content="SI Digitize brings digital strategy, technology, and data together to help ambitious organizations move forward." />
+    <title>SI Digitize — Digital, made purposeful</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#09172f"
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="bg-white font-sans text-slate-900 antialiased selection:bg-blue-200 selection:text-blue-950">
+    <header class="sticky top-0 z-30 border-b border-slate-100 bg-white/95 shadow-sm shadow-slate-900/[0.03] backdrop-blur">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-8 lg:px-12" aria-label="Main navigation">
+        <a href="#home" class="rounded-lg" aria-label="SI Digitize home">
+          <img src="./sidigitize-logo.png" alt="SI Digitize" class="h-10 w-auto" />
+        </a>
+        <div class="hidden items-center gap-8 rounded-full border border-blue-100 bg-white/80 px-7 py-3 text-sm font-medium text-slate-600 shadow-sm backdrop-blur-md md:flex">
+          <a class="transition hover:text-blue-700" href="#services">Services</a>
+          <a class="transition hover:text-blue-700" href="#process">Our process</a>
+          <a class="transition hover:text-blue-700" href="#sectors">Who we support</a>
+          <a class="transition hover:text-blue-700" href="#about">About</a>
+          <a class="transition hover:text-blue-700" href="#contact">Contact</a>
+        </div>
+        <a href="#contact" class="hidden items-center gap-2 rounded-lg border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-blue-800 transition hover:border-blue-300 hover:bg-blue-50 sm:inline-flex">
+          Talk with our team <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+        </a>
+        <button id="menu-toggle" class="inline-flex items-center justify-center rounded-full border border-blue-200 bg-white/80 p-3 text-blue-800 shadow-sm md:hidden" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </nav>
+      <div id="mobile-menu" class="mx-5 hidden rounded-2xl border border-blue-100 bg-white p-4 text-ink shadow-xl md:hidden">
+        <a class="block rounded-xl px-4 py-3 hover:bg-blue-50" href="#services">Services</a>
+        <a class="block rounded-xl px-4 py-3 hover:bg-blue-50" href="#process">Our process</a>
+        <a class="block rounded-xl px-4 py-3 hover:bg-blue-50" href="#sectors">Who we support</a>
+        <a class="block rounded-xl px-4 py-3 hover:bg-blue-50" href="#about">About</a>
+        <a class="block rounded-xl px-4 py-3 hover:bg-blue-50" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="relative isolate min-h-[700px] scroll-mt-24 overflow-hidden bg-white text-ink sm:min-h-[740px]">
+        <div class="absolute inset-0 -z-10 bg-gradient-to-br from-white via-white to-blue-50"></div>
+        <div class="absolute right-0 top-28 -z-10 h-96 w-96 rounded-full bg-blue-100/70 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -z-10 h-64 w-64 rounded-full bg-slate-100/80 blur-3xl"></div>
+        <div class="relative z-10 mx-auto grid min-h-[700px] max-w-7xl items-center px-5 py-20 sm:min-h-[740px] sm:px-8 sm:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:px-12">
+          <div class="max-w-2xl">
+            <div class="mb-7 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-blue-800">
+              <span class="h-px w-8 bg-blue-500"></span> Digital strategy · Technology · Growth
+            </div>
+            <h1 class="max-w-xl text-4xl font-semibold leading-[1.08] tracking-[-0.045em] sm:text-5xl lg:text-6xl">Digital strategy and technology <span class="text-blue-700">for a stronger business.</span></h1>
+            <p class="mt-7 max-w-xl text-lg leading-8 text-slate-600">SI Digitize helps organizations make confident digital decisions through thoughtful strategy, reliable technology, and useful data.</p>
+            <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+              <a href="#contact" class="group inline-flex items-center justify-center gap-3 rounded-lg bg-blue-700 px-6 py-4 text-sm font-semibold text-white transition hover:bg-blue-800">Discuss your goals <svg class="h-4 w-4 shrink-0 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" /></svg></a>
+              <a href="#services" class="inline-flex items-center justify-center gap-3 rounded-lg border border-slate-300 bg-white px-6 py-4 text-sm font-semibold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50">Explore our services <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6" /></svg></a>
+            </div>
+            <div class="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-slate-200 pt-5 text-sm text-slate-600">
+              <span>Digital marketing</span><span class="hidden h-1 w-1 rounded-full bg-blue-300 sm:block"></span>
+              <span>IT consulting</span><span class="hidden h-1 w-1 rounded-full bg-blue-300 sm:block"></span>
+              <span>Analytics &amp; development</span>
+            </div>
+          </div>
+          <div class="relative z-10 hidden w-full max-w-[34rem] lg:block" aria-label="Illustration of SI Digitize services">
+            <div class="absolute -inset-5 rounded-[2rem] bg-blue-50/80"></div>
+            <div class="relative rounded-3xl border border-blue-100 bg-white p-7 shadow-xl shadow-blue-950/5">
+              <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
+                <div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-blue-700">A connected approach</p><p class="mt-2 text-lg font-semibold text-ink">Strategy to meaningful progress</p></div>
+                <svg class="h-7 w-7 shrink-0 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-7"/><circle cx="19" cy="6" r="1"/></svg>
+              </div>
+              <div class="mt-6 grid grid-cols-3 gap-3">
+                <div class="rounded-2xl bg-slate-50 p-4"><span class="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-100 bg-white text-blue-700"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3m10 7h-3M5 12H2m10 10v-3"/></svg></span><p class="mt-4 text-sm font-semibold text-ink">Strategy</p><p class="mt-1 text-xs leading-5 text-slate-500">Start with your goals</p></div>
+                <div class="rounded-2xl bg-slate-50 p-4"><span class="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-100 bg-white text-blue-700"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4m-5-9 3-3 3 2 4-4"/></svg></span><p class="mt-4 text-sm font-semibold text-ink">Technology</p><p class="mt-1 text-xs leading-5 text-slate-500">Build with purpose</p></div>
+                <div class="rounded-2xl bg-slate-50 p-4"><span class="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-100 bg-white text-blue-700"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-7"/><circle cx="19" cy="6" r="1"/></svg></span><p class="mt-4 text-sm font-semibold text-ink">Insight</p><p class="mt-1 text-xs leading-5 text-slate-500">Make clearer decisions</p></div>
+              </div>
+              <div class="mt-5 flex items-center gap-3 rounded-xl border border-slate-100 px-4 py-3 text-sm text-slate-600"><svg class="h-5 w-5 shrink-0 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>One partner for digital and technology needs</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="relative z-10 -mt-6 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="grid gap-px overflow-hidden rounded-2xl border border-slate-200 bg-slate-200 shadow-lg shadow-slate-900/[0.04] sm:grid-cols-3">
+          <div class="flex items-center gap-4 bg-white p-6 sm:p-7"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span><span class="block text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">The focus</span><span class="mt-1 block font-semibold text-ink">Your business goals</span></span></div>
+          <div class="flex items-center gap-4 bg-white p-6 sm:p-7"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-7"/><circle cx="19" cy="6" r="1"/></svg></span><span><span class="block text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">The approach</span><span class="mt-1 block font-semibold text-ink">Clear, practical execution</span></span></div>
+          <div class="flex items-center gap-4 bg-white p-6 sm:p-7"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2m16 0v-2a4 4 0 0 0-3-3.87M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm10-7a4 4 0 0 1 0 7"/></svg></span><span><span class="block text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">The partnership</span><span class="mt-1 block font-semibold text-ink">Shared accountability</span></span></div>
+        </div>
+      </section>
+
+      <section id="services" class="mx-auto max-w-7xl scroll-mt-24 px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
+        <div class="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-blue-700">What we do</p>
+            <h2 class="mt-5 max-w-lg text-4xl font-semibold tracking-[-0.045em] text-ink sm:text-5xl">The right expertise for what comes next.</h2>
+          </div>
+          <p class="max-w-2xl text-lg leading-8 text-slate-600">From sharper digital experiences to dependable technology and clearer data, our services help your organization move forward with confidence.</p>
+        </div>
+        <div class="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="group flex min-h-[292px] flex-col rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-950/5 sm:p-8">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-700 transition group-hover:bg-blue-700 group-hover:text-white"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19V5m0 14h16M8 15l3-4 3 2 5-7"/><circle cx="19" cy="6" r="1" fill="currentColor"/></svg></div>
+            <h3 class="mt-7 text-xl font-semibold text-ink">Digital marketing</h3><p class="mt-3 leading-7 text-slate-600">Build visibility and connect with the people who matter through thoughtful, data-informed digital strategies.</p><a href="#contact" class="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-blue-700">Grow your reach <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" /></svg></a>
+          </article>
+          <article class="group flex min-h-[292px] flex-col rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-950/5 sm:p-8">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-700 transition group-hover:bg-blue-700 group-hover:text-white"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v14H4zM8 9h8M8 13h3m2 0h3m-8 3h8"/></svg></div>
+            <h3 class="mt-7 text-xl font-semibold text-ink">Data analytics &amp; BI</h3><p class="mt-3 leading-7 text-slate-600">Bring your information into focus and turn it into practical insight for better decisions.</p><a href="#contact" class="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-blue-700">Find the signal <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" /></svg></a>
+          </article>
+          <article class="group flex min-h-[292px] flex-col rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-950/5 sm:p-8">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-700 transition group-hover:bg-blue-700 group-hover:text-white"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 7v5c0 4.5 3.2 7.7 8 9 4.8-1.3 8-4.5 8-9V7l-8-4Z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg></div>
+            <h3 class="mt-7 text-xl font-semibold text-ink">IT consulting</h3><p class="mt-3 leading-7 text-slate-600">Make technology decisions that support your priorities, improve efficiency, and prepare you for change.</p><a href="#contact" class="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-blue-700">Talk through a challenge <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" /></svg></a>
+          </article>
+          <article class="group flex min-h-[292px] flex-col rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-950/5 sm:p-8">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-700 transition group-hover:bg-blue-700 group-hover:text-white"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M5 4h14v16H5zM9 8h6m-6 4h6m-6 4h3"/><path stroke-linecap="round" d="M8 2v4m8-4v4"/></svg></div>
+            <h3 class="mt-7 text-xl font-semibold text-ink">App development</h3><p class="mt-3 leading-7 text-slate-600">Create custom digital tools and applications shaped around your users, workflows, and vision.</p><a href="#contact" class="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-blue-700">Shape an idea <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" /></svg></a>
+          </article>
+          <article class="group flex min-h-[292px] flex-col rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-950/5 sm:p-8">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-700 transition group-hover:bg-blue-700 group-hover:text-white"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 2m5-2a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/><path stroke-linecap="round" d="M8 3 6 5m10-2 2 2"/></svg></div>
+            <h3 class="mt-7 text-xl font-semibold text-ink">Tech support &amp; maintenance</h3><p class="mt-3 leading-7 text-slate-600">Keep the technology your business depends on supported, maintained, and ready for everyday work.</p><a href="#contact" class="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-blue-700">Get dependable support <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" /></svg></a>
+          </article>
+          <a href="#contact" class="group flex min-h-72 flex-col justify-between rounded-2xl border border-blue-100 bg-blue-50/70 p-8 text-ink transition hover:border-blue-300 hover:bg-blue-50 sm:p-9">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl border border-blue-200 bg-white text-blue-700 transition group-hover:rotate-45"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+            <span><span class="block text-sm font-semibold text-slate-500">Have a different challenge?</span><span class="mt-2 block text-2xl font-semibold leading-snug">Let’s find the right solution together.</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section id="process" class="scroll-mt-24 bg-slate-50">
+        <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-12 lg:py-28">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">How we work</p>
+            <h2 class="mt-5 text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">A clear path from challenge to progress.</h2>
+            <p class="mt-5 text-lg leading-8 text-slate-600">We keep the work focused on your goals, with a practical process that makes the next step clear.</p>
+          </div>
+          <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="rounded-2xl border border-slate-200 bg-white p-6"><span class="text-sm font-semibold text-blue-700">01</span><h3 class="mt-7 text-lg font-semibold text-ink">Understand</h3><p class="mt-3 text-sm leading-6 text-slate-600">Start with your objectives, current setup, and the challenge you want to solve.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-6"><span class="text-sm font-semibold text-blue-700">02</span><h3 class="mt-7 text-lg font-semibold text-ink">Plan</h3><p class="mt-3 text-sm leading-6 text-slate-600">Agree on a focused direction and the services that fit your priorities.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-6"><span class="text-sm font-semibold text-blue-700">03</span><h3 class="mt-7 text-lg font-semibold text-ink">Deliver</h3><p class="mt-3 text-sm leading-6 text-slate-600">Put the plan into practice with clear communication and considered execution.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-6"><span class="text-sm font-semibold text-blue-700">04</span><h3 class="mt-7 text-lg font-semibold text-ink">Improve</h3><p class="mt-3 text-sm leading-6 text-slate-600">Review what is working and identify sensible opportunities to refine.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="sectors" class="scroll-mt-24 bg-white">
+        <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-12 lg:py-28">
+          <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+            <div><p class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">Who we support</p><h2 class="mt-5 text-4xl font-semibold tracking-[-0.04em] text-ink sm:text-5xl">Digital work shaped around your business.</h2></div>
+            <p class="max-w-2xl text-lg leading-8 text-slate-600">SI Digitize works with B2B, B2C, and e-commerce organizations. We start with how your business operates and tailor the approach to the people you serve.</p>
+          </div>
+          <div class="mt-12 grid gap-4 md:grid-cols-3">
+            <article class="rounded-2xl border border-slate-200 p-7 transition hover:border-blue-200 hover:bg-blue-50/50"><span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-sm font-semibold text-blue-700">B2B</span><h3 class="mt-6 text-xl font-semibold text-ink">Business to business</h3><p class="mt-3 leading-7 text-slate-600">Support complex services and relationships with clear digital communication, useful data, and fit-for-purpose technology.</p></article>
+            <article class="rounded-2xl border border-slate-200 p-7 transition hover:border-blue-200 hover:bg-blue-50/50"><span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-sm font-semibold text-blue-700">B2C</span><h3 class="mt-6 text-xl font-semibold text-ink">Business to consumer</h3><p class="mt-3 leading-7 text-slate-600">Create accessible digital experiences and marketing that help people find, understand, and engage with your brand.</p></article>
+            <article class="rounded-2xl border border-slate-200 p-7 transition hover:border-blue-200 hover:bg-blue-50/50"><span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-sm font-semibold text-blue-700">E</span><h3 class="mt-6 text-xl font-semibold text-ink">E-commerce</h3><p class="mt-3 leading-7 text-slate-600">Bring your storefront, customer experience, analytics, and supporting technology into a more connected view.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="approach" class="scroll-mt-24 overflow-hidden bg-[#edf4fb]">
+        <div class="mx-auto grid max-w-7xl gap-14 px-5 py-24 sm:px-8 lg:grid-cols-2 lg:items-center lg:px-12 lg:py-32">
+          <div class="relative min-h-[420px] overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-50 via-white to-sky-100 p-8 text-ink ring-1 ring-blue-100 sm:p-12">
+            <div class="absolute -right-10 -top-10 h-64 w-64 rounded-full bg-blue-300/40 blur-3xl"></div>
+            <div class="relative flex h-full min-h-[340px] flex-col justify-between">
+              <div class="flex items-center justify-between"><span class="rounded-full border border-blue-200 bg-white/70 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-blue-800">Our mission</span><svg class="h-6 w-6 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4" /></svg></div>
+              <div><p class="text-3xl font-medium leading-snug tracking-tight sm:text-4xl">“Your goals, our mission. We make your aspirations our own.”</p><p class="mt-6 text-sm text-slate-600">SI Digitize</p></div>
+              <div class="flex items-end justify-between"><span class="text-xs uppercase tracking-[0.2em] text-blue-700/60">People · Purpose · Progress</span><span class="text-5xl font-light text-blue-800/15">01</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-blue-700">A partnership with purpose</p>
+            <h2 class="mt-5 text-4xl font-semibold tracking-[-0.045em] text-ink sm:text-5xl">Good work starts with understanding yours.</h2>
+            <p class="mt-6 text-lg leading-8 text-slate-600">Every organization has its own ambitions and obstacles. We listen first, then bring digital marketing, technology, and data expertise together around the outcome you want.</p>
+            <p class="mt-4 leading-7 text-slate-600">Our team supports B2B, B2C, and e-commerce organizations with a focus on clear communication, ethical practices, and practical solutions.</p>
+            <a href="#about" class="mt-8 inline-flex items-center gap-3 rounded-lg bg-blue-700 px-6 py-4 text-sm font-bold text-white transition hover:bg-blue-800">Meet SI Digitize <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" /></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="mx-auto max-w-7xl scroll-mt-24 px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
+        <div class="grid gap-14 lg:grid-cols-[0.78fr_1.22fr] lg:items-center">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-blue-700">Who we are</p>
+            <h2 class="mt-5 text-4xl font-semibold tracking-[-0.045em] text-ink sm:text-5xl">A thoughtful partner for a changing digital world.</h2>
+            <p class="mt-6 text-lg leading-8 text-slate-600">Founded by Anil Sharma, SI Digitize brings strategic thinking and hands-on technology expertise to businesses ready to grow.</p>
+            <p class="mt-4 leading-7 text-slate-600">We work across digital marketing, web and app development, IT consulting, and business intelligence to help make complex decisions feel clearer.</p>
+          </div>
+          <div class="relative rounded-[2rem] bg-white p-7 shadow-xl shadow-slate-900/5 ring-1 ring-slate-200 sm:p-10">
+            <div class="absolute right-8 top-8 h-24 w-24 rounded-full bg-cyan-100/70"></div>
+            <div class="relative flex flex-col gap-8 sm:flex-row sm:items-end">
+              <div class="flex h-36 w-36 shrink-0 items-center justify-center rounded-[1.75rem] bg-gradient-to-br from-blue-700 to-indigo-900 text-5xl font-semibold tracking-tight text-white shadow-lg">AS</div>
+              <div class="pb-1"><p class="text-xs font-bold uppercase tracking-[0.2em] text-blue-700">Founder &amp; Director</p><h3 class="mt-3 text-3xl font-semibold tracking-tight text-ink">Anil Sharma</h3><p class="mt-3 max-w-md text-slate-600">“We adopt your company’s objectives and ambitions as our own.”</p></div>
+            </div>
+            <div class="mt-10 grid gap-4 border-t border-slate-200 pt-7 sm:grid-cols-2"><div><p class="text-xs font-bold uppercase tracking-[0.17em] text-slate-400">Based in</p><p class="mt-2 font-medium text-slate-800">Ghaziabad, Uttar Pradesh</p></div><div><p class="text-xs font-bold uppercase tracking-[0.17em] text-slate-400">Working with</p><p class="mt-2 font-medium text-slate-800">B2B · B2C · E-commerce</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-gradient-to-br from-blue-50 via-white to-sky-100 py-16 text-ink sm:py-20">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+          <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-16">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[0.22em] text-blue-700">From our clients</p>
+              <h2 class="mt-5 max-w-lg text-4xl font-semibold tracking-[-0.04em] sm:text-5xl">A strong strategy makes a difference.</h2>
+              <p class="mt-5 max-w-md leading-7 text-slate-600">Thoughtful digital work should help organizations move forward with greater clarity and confidence.</p>
+            </div>
+            <article class="rounded-2xl border border-blue-100 bg-white p-7 shadow-lg shadow-blue-900/5 sm:p-10">
+              <div class="flex flex-wrap items-center justify-between gap-5">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-12 w-12 items-center justify-center rounded-full border border-blue-100 bg-blue-50 text-blue-700"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg></span>
+                  <span><span class="block font-semibold text-ink">Akhil</span><span class="mt-1 block text-sm text-slate-500">Client feedback</span></span>
+                </div>
+                <div class="flex gap-1 text-blue-600" role="img" aria-label="5 out of 5 stars">
+                  <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" /></svg>
+                  <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" /></svg>
+                  <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" /></svg>
+                  <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" /></svg>
+                  <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" /></svg>
+                </div>
+              </div>
+              <blockquote class="mt-8 border-l-2 border-blue-200 pl-5 text-lg leading-8 text-slate-700 sm:text-xl">“Thanks to SI Digitize, our digital strategy is on point. Anil’s expertise delivered impressive results!”</blockquote>
+              <p class="mt-7 border-t border-slate-100 pt-5 text-xs text-slate-500">Client feedback featured on the current SI Digitize website.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="relative scroll-mt-24 overflow-hidden bg-[#f4f8fc]">
+        <div class="absolute -left-24 top-10 h-72 w-72 rounded-full bg-cyan-200/30 blur-3xl"></div>
+        <div class="relative mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
+          <div class="grid gap-14 lg:grid-cols-[1fr_0.8fr]">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[0.22em] text-blue-700">Let’s team up</p>
+              <h2 class="mt-5 max-w-2xl text-4xl font-semibold tracking-[-0.05em] text-ink sm:text-6xl">Ready to kickstart your digital journey?</h2>
+              <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">Tell us what you’re working toward. We’ll start with a conversation about your goals and the right next step.</p>
+              <form id="contact-form" class="mt-9 flex max-w-xl flex-col gap-3 sm:flex-row">
+                <label class="sr-only" for="email">Your email address</label>
+                <input id="email" name="email" type="email" required placeholder="Your work email" class="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-blue-600 focus:ring-4 focus:ring-blue-100" />
+                <button type="submit" class="inline-flex items-center justify-center gap-3 rounded-lg bg-blue-700 px-7 py-4 text-sm font-bold text-white transition hover:bg-blue-800">Start a conversation <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></button>
+              </form>
+              <p id="form-note" class="mt-3 min-h-6 text-sm text-slate-500">Your email app will open with a message addressed to SI Digitize.</p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-8 shadow-xl shadow-slate-900/5 ring-1 ring-slate-200 sm:p-10">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400">Get in touch</p>
+              <div class="mt-7 space-y-6">
+                <a href="mailto:hello@sidigitize.com" class="group flex gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><span class="block text-sm text-slate-500">Email</span><span class="mt-1 block font-semibold text-ink group-hover:text-blue-700">hello@sidigitize.com</span></span></a>
+                <a href="tel:+918383071964" class="group flex gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.5v3a1.5 1.5 0 0 1-1.7 1.5A18.7 18.7 0 0 1 3 5.7 1.5 1.5 0 0 1 4.5 4h3A1.5 1.5 0 0 1 9 5.3l.6 2.9a1.5 1.5 0 0 1-.4 1.4l-1.3 1.3a15 15 0 0 0 5.5 5.5l1.3-1.3a1.5 1.5 0 0 1 1.4-.4l2.9.6a1.5 1.5 0 0 1 1.2 1.2Z"/></svg></span><span><span class="block text-sm text-slate-500">Call</span><span class="mt-1 block font-semibold text-ink group-hover:text-blue-700">+91 83830 71964</span></span></a>
+                <div class="flex gap-4"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><span class="block text-sm text-slate-500">Visit</span><span class="mt-1 block font-semibold leading-6 text-ink">UG 22 — Ansal Plaza, Sector 1, Vaishali,<br />Ghaziabad, Uttar Pradesh 201010</span></span></div>
+              </div>
+              <div class="mt-8 rounded-2xl bg-[#edf4fb] p-5"><p class="text-sm font-semibold text-ink">A clear first step</p><p class="mt-2 text-sm leading-6 text-slate-600">Share your goals and the challenges you’re facing. We’ll take it from there.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-blue-100 bg-white text-ink">
+      <div class="mx-auto flex max-w-7xl flex-col gap-8 px-5 py-9 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-12">
+        <a href="#home" class="inline-flex w-fit rounded-xl bg-white px-3 py-2"><img src="./sidigitize-logo.png" alt="SI Digitize" class="h-8 w-auto" /></a>
+        <p class="text-sm text-slate-500">Thoughtful technology. Meaningful progress.</p>
+        <div class="flex flex-wrap items-center gap-5 text-sm text-slate-600"><a class="transition hover:text-blue-700" href="#services">Services</a><a class="transition hover:text-blue-700" href="#about">About</a><a class="transition hover:text-blue-700" href="#contact">Contact</a><span class="text-slate-500">© <span id="year"></span> SI Digitize</span></div>
+      </div>
+    </footer>
+
+    <script>
+      const menuButton = document.querySelector("#menu-toggle");
+      const mobileMenu = document.querySelector("#mobile-menu");
+      menuButton.addEventListener("click", () => {
+        const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isExpanded));
+        menuButton.setAttribute("aria-label", isExpanded ? "Open navigation" : "Close navigation");
+        mobileMenu.classList.toggle("hidden", isExpanded);
+      });
+      mobileMenu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation");
+      }));
+      document.querySelector("#year").textContent = new Date().getFullYear();
+      document.querySelector("#contact-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const email = document.querySelector("#email").value.trim();
+        const subject = encodeURIComponent("Let’s talk about my digital goals");
+        const body = encodeURIComponent(`Hello SI Digitize,\n\nI’d like to discuss my digital goals.\n\nYou can reach me at: ${email}`);
+        document.querySelector("#form-note").textContent = "Opening your email app with your message to SI Digitize.";
+        window.location.href = `mailto:hello@sidigitize.com?subject=${subject}&body=${body}`;
+      });
+    </script>
+  </body>
+</html>
